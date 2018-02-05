@@ -121,7 +121,7 @@ Our `main` function could look like the following code.
 
 ```rust
 fn main(){
-    let target = brick3x3x3();
+    let target = brick(3, 3, 3);
     let bag = slothouber_graatsma_bag();
     let partial_solution = Solution::empty();
 
